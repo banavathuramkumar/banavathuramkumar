@@ -1,9 +1,9 @@
 <div align="center">
 
-<h1>Hi there, I'm Banavathu Ramkumar 👋</h1>
+<h1>Banavathu Ramkumar</h1>
 
 <p>
-  <strong>AI/ML & Full-Stack Engineer</strong> · <strong>Ex-Intern @ Agumentik Group of Companies</strong>
+  <strong>AI/ML &amp; Full-Stack Engineer</strong> · <strong>Intern @ Infosys Springboard</strong> · <strong>Ex-Intern @ Agumentik Group of Companies</strong>
 </p>
 
 <p>
@@ -14,30 +14,31 @@
 
 <p>
   <a href="mailto:banavathuramkumar@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-banavathuramkumar%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Gmail-banavathuramkumar%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://github.com/banavathuramkumar?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-22%2B%20Repositories-6366f1?style=flat-square&logo=github&logoColor=white" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Repositories-22%2B%20Projects-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=banavathuramkumar&label=Profile%20Views&color=06b6d4&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=banavathuramkumar&label=PROFILE%20VIEWS&color=0891B2&style=for-the-badge" alt="Profile Views" />
 </p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🔭 **AI/ML & Full-Stack Engineer** specializing in end-to-end machine learning pipelines, FastAPI inference services, and modern React applications.
-- 💼 **Full Stack Developer Intern** at **Agumentik Group of Companies** — contributed to production client SaaS & web applications (*SpeedCopy*, *Linking Road*).
-- 🧠 **Focus Areas:** Applied Machine Learning, NLP Data Augmentation, Network Security AI, Event-Driven Microservices, and Modern UI Engineering.
-- 📫 **Contact:** [banavathuramkumar@gmail.com](mailto:banavathuramkumar@gmail.com)
+- **Role:** AI/ML & Full-Stack Engineer specializing in end-to-end machine learning pipelines, FastAPI inference services, and modern React applications.
+- **Infosys Springboard:** Completed internship focused on applied software engineering and intelligent application development.
+- **Agumentik Group of Companies:** Full Stack Developer Intern — contributed to production client SaaS & web applications (*SpeedCopy*, *Linking Road*).
+- **Focus Areas:** Applied Machine Learning, NLP Data Augmentation, Network Security AI, Event-Driven Microservices, and Modern UI Engineering.
+- **Contact:** [banavathuramkumar@gmail.com](mailto:banavathuramkumar@gmail.com)
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 
-### 🤖 Machine Learning, AI & Data Science
+### Machine Learning, AI & Data Science
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
@@ -50,7 +51,7 @@
   <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
 </p>
 
-### ⚙️ Backend, Microservices & Databases
+### Backend, Microservices & Databases
 <p>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
@@ -61,7 +62,7 @@
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
 </p>
 
-### 🎨 Frontend, Desktop & Languages
+### Frontend, Desktop & Languages
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
@@ -74,7 +75,7 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
 
-### 🧰 DevOps, Tools & Integrations
+### DevOps, Tools & Integrations
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -86,7 +87,7 @@
 
 ---
 
-## 📈 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=banavathuramkumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=06b6d4&icon_color=6366f1" height="170" />
