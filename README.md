@@ -1,17 +1,25 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:06b6d4,100:ec4899&height=210&section=header&text=Banavathu%20Ramkumar&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20%26%20Full-Stack%20Engineer%20%7C%20Ex-Intern%20%40%20Agumentik&descAlignY=58&descSize=18" width="100%" />
+<h1>Hi there, I'm Banavathu Ramkumar 👋</h1>
 
-<!-- Contact & Profile Badges -->
+<p>
+  <strong>AI/ML & Full-Stack Engineer</strong> · <strong>Ex-Intern @ Agumentik Group of Companies</strong>
+</p>
+
+<p>
+  Building production machine learning systems, NLP pipelines, and scalable full-stack web applications.
+</p>
+
+<br />
+
 <p>
   <a href="mailto:banavathuramkumar@gmail.com">
-    <img src="https://img.shields.io/badge/Email-banavathuramkumar%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Gmail-banavathuramkumar%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/banavathuramkumar">
-    <img src="https://img.shields.io/badge/GitHub-banavathuramkumar-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/banavathuramkumar?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-22%2B%20Repositories-6366f1?style=flat-square&logo=github&logoColor=white" alt="Repositories" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=banavathuramkumar&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=banavathuramkumar&label=Profile%20Views&color=06b6d4&style=flat-square" alt="Profile Views" />
 </p>
 
 </div>
@@ -20,10 +28,10 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 **AI/ML & Full-Stack Engineer** building end-to-end machine learning systems, NLP pipelines, and scalable web applications.
-- 💼 **Full Stack Developer Intern** at **Agumentik Group of Companies** — contributed to production client SaaS & web apps (*SpeedCopy*, *Linking Road*).
-- 🧠 **Focus Areas:** Applied Machine Learning, NLP Augmentation, Network Security AI, Event-Driven Microservices, and Modern React UIs.
-- ⚡ **Core Stack:** `Python` · `Scikit-learn` · `FastAPI` · `React` · `Node.js` · `MongoDB` · `Apache Kafka` · `Java`
+- 🔭 **AI/ML & Full-Stack Engineer** specializing in end-to-end machine learning pipelines, FastAPI inference services, and modern React applications.
+- 💼 **Full Stack Developer Intern** at **Agumentik Group of Companies** — contributed to production client SaaS & web applications (*SpeedCopy*, *Linking Road*).
+- 🧠 **Focus Areas:** Applied Machine Learning, NLP Data Augmentation, Network Security AI, Event-Driven Microservices, and Modern UI Engineering.
+- 📫 **Contact:** [banavathuramkumar@gmail.com](mailto:banavathuramkumar@gmail.com)
 
 ---
 
@@ -78,54 +86,6 @@
 
 ---
 
-## 🚀 Featured Engineering Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/banavathuramkumar/retainiq-telecom-churn-intelligence">RetainIQ – Telecom Churn Intelligence</a></h3>
-      <p>End-to-end ML SaaS platform predicting customer churn (Random Forest, ROC-AUC <b>0.8345</b>, Recall <b>77.0%</b>), monthly billing (<b>R² 0.9988</b>), K-Means segmentation, and NearestNeighbors peer-backed retention offers.</p>
-      <sub><code>Python</code> · <code>Scikit-learn</code> · <code>FastAPI</code> · <code>React</code> · <code>Tailwind</code> · <code>MongoDB</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚖️ <a href="https://github.com/banavathuramkumar/clause-augment-ai">ClauseAugment AI</a></h3>
-      <p>Controlled legal NLP data augmentation engine and zero-data-leakage classification benchmark for commercial contract clauses featuring semantic guardrails and 6 algorithmic augmenters.</p>
-      <sub><code>Python</code> · <code>NLP</code> · <code>Scikit-learn</code> · <code>Data Augmentation</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/banavathuramkumar/NetShield-AI">NetShield AI</a></h3>
-      <p>AI-powered network anomaly detection & intrusion monitoring platform with real-time packet inspection (Scapy) and dual ML threat classification (Random Forest & XGBoost on CICIDS2017).</p>
-      <sub><code>Python</code> · <code>XGBoost</code> · <code>Random Forest</code> · <code>Scapy</code> · <code>React</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🩺 <a href="https://github.com/banavathuramkumar/AI-Medical-Report-Analyzer">AI Medical Report Analyzer</a></h3>
-      <p>Event-driven microservices platform for automated medical report analysis powered by Google Gemini AI and Apache Kafka streaming.</p>
-      <sub><code>Google Gemini AI</code> · <code>Apache Kafka</code> · <code>React</code> · <code>Node.js</code> · <code>MongoDB</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤝 <a href="https://github.com/banavathuramkumar/SkillSync">SkillSync</a></h3>
-      <p>Intelligent matchmaking and real-time collaboration platform connecting developers, designers, and innovators for hackathons, SIH, and startup squads.</p>
-      <sub><code>React</code> · <code>Node.js</code> · <code>Express</code> · <code>MongoDB</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/banavathuramkumar/Smart-EV-Charging-Station-Slot-Management-System">EV ChargeHub</a></h3>
-      <p>Modular 4-tier enterprise desktop application engineered in pure Java to resolve highway range anxiety and charging bay contention.</p>
-      <sub><code>Java</code> · <code>JavaFX 21</code> · <code>SQLite JDBC</code> · <code>Multithreading</code></sub>
-    </td>
-  </tr>
-</table>
-
-### 🌟 Additional Highlights
-- **[Cravora (Food Delivery)](https://github.com/banavathuramkumar/food-delivery)** — Full-stack MERN food ordering platform with JWT auth, Stripe payments, COD, and admin dashboard.
-- **[Winter Arc Tracker](https://github.com/banavathuramkumar/Winter-Arc-Tracker)** — Full-stack habit & discipline tracker with dynamic daily scoring, streaks, and sleep recovery analytics.
-- **[Dynamic MERN Portfolio](https://github.com/banavathuramkumar/Portifolio)** — CMS-driven developer portfolio backed by MongoDB REST APIs, Vite, Tailwind CSS, and Framer Motion.
-
----
-
 ## 📈 GitHub Analytics
 
 <div align="center">
@@ -135,8 +95,4 @@
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=banavathuramkumar&theme=tokyonight&hide_border=true&background=0D1117&ring=6366f1&fire=06b6d4&currStreakLabel=06b6d4" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:06b6d4,100:ec4899&height=110&section=footer" width="100%" />
 </div>
